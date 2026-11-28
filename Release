@@ -6,16 +6,16 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Ruabbit Cydia/APT repository
-Date: Sat, 28 Nov 2026 22:54:28 GMT
+Date: Sat, 28 Nov 2026 22:57:29 GMT
 MD5Sum:
- dd11e6bba5eecfd4261a7f0c0756a142            14374 Packages
- eb489eb393452260a8593fdcc12ccad9             5449 Packages.gz
- 52952e3b3288c72e44e30fde4abedde4             5389 Packages.bz2
+ d3bea3bf09b43839eecba8f1327d7619            14374 Packages
+ eb88479bafad1f2e19f5212f3feb1532             5447 Packages.gz
+ e7c9cd3d8571036b895eb3db90c4fb93             5384 Packages.bz2
 SHA1:
- df2ba864097770d65b3782cde1e8b92b54c05af2            14374 Packages
- b65b285bec27226d17fb1b1db69a5d3a3425da1d             5449 Packages.gz
- faf3a97fed2b27fbfbd7874fe2c81179059715d7             5389 Packages.bz2
+ 5dea3afc32591fc9f0655d0033310e8368d096e3            14374 Packages
+ 993225bb61e24d5481f39d289d03f332c9b32921             5447 Packages.gz
+ b049fc1eb82df8ce9f8feb767409dd2cf4e79735             5384 Packages.bz2
 SHA256:
- e4e0273888aefa767052b15f387b9833c3ed9b94487f1ef282e2f7eb3f165ab6            14374 Packages
- 693c0e286c01adc88d95e9abb7be7a18d1c1a23b6ed97ba0f501137f6c9d42dc             5449 Packages.gz
- 3af3a7e1086a6ad56866cddfaf2ec1b60775f2693b77c9d6a3e19726ad66fe61             5389 Packages.bz2
+ 7447482c937ba784b44ce2921abcf6fbf9f1cee3f8b100ed49a0dc613321e354            14374 Packages
+ 53330f0faeb11ac8c6be43bb131aeabe7b9b8b503df506b4e8d63536473e40a0             5447 Packages.gz
+ 14b7683daac6fbcdb820dfad0b7db94ffb1ebd03cf4d15a7ac225b4fd4500ba0             5384 Packages.bz2
