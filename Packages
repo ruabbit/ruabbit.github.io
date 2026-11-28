@@ -180,13 +180,13 @@ Maintainer: tanmy
 Author: tanmy
 Section: Tweaks
 Depends: firmware (>= 15.0), ellekit, preferenceloader
-Filename: debs/com.tanmy.egginccustomizer_0.4.21_iphoneos-arm64.deb
-Size: 161294
-MD5sum: d944c5b886dd0e21caf6a3cf025b9f9c
-SHA1: 4839e432df830d6918528b585a432b8b13365f1d
-SHA256: b04b85b66f779ea887f27d41c19b3ab191c1d1e81192f35b90ae4eaa20a0fccb
+Filename: debs/com.tanmy.egginccustomizer_0.4.22_iphoneos-arm64.deb
+Size: 167446
+MD5sum: 0d55f2197ab7d868f67a6d749a142b2f
+SHA1: 9bd9eba1cb3c925bd6710bf83cc57ab239ea7dba
+SHA256: 495827b9cc78a59cfa4dafd9b415a0b7fdb43b99f370bca3c087da3447601866
 Architecture: iphoneos-arm64
-Version: 0.4.21
+Version: 0.4.22
 Installed-Size: 760
 
 Package: com.tweaksbylogan.falcon
